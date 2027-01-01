@@ -47,6 +47,14 @@ Built in a team of four for the **PolyFinances Datathon 2026** (National Bank ×
 
 [Code](https://github.com/cudapuca0/second-look-datathon) · [Demo video](https://youtu.be/UqbCAich9a0)
 
+### Financial Risk Intelligence: News Sentiment and Card Fraud
+
+Deep learning project with two independent PyTorch models. A BiLSTM classifies the sentiment of financial news (72% test accuracy, 0.67 macro F1), and a neural network flags credit card fraud, catching 53 of 71 test frauds with 14 false alarms.
+
+**Tools:** Python, PyTorch, scikit-learn, Deep Learning, NLP, Imbalanced Classification
+
+[Code](https://github.com/cudapuca0/financial-risk-intelligence)
+
 ### Violence Against Human Rights Defenders
 
 International research project conducted in Germany combining machine learning, econometrics, and public policy to analyze patterns of violence against human rights activists worldwide.
